@@ -87,5 +87,3 @@ Findings that are **out of scope** for this policy:
 **Kabita Mandol** (author / maintainer)
 - Email:
 - GitHub: <https://github.com/kabitacodeforge>
-- LinkedIn: <https://github.com/kabitacodeforge>
-- Website: <https://github.com/kabitacodeforge>

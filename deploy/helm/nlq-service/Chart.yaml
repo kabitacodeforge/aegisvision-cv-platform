@@ -1,0 +1,9 @@
+apiVersion: v2
+name: nlq-service
+description: AegisVision natural-language query translator
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+home: https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+sources:
+  - https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System

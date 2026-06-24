@@ -1,0 +1,9 @@
+apiVersion: v2
+name: drift-detection-service
+description: AegisVision concept-drift detector
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+home: https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+sources:
+  - https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System

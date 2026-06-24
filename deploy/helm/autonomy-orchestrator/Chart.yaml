@@ -1,0 +1,9 @@
+apiVersion: v2
+name: autonomy-orchestrator
+description: AegisVision continuous-autonomy control loop
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+home: https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+sources:
+  - https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System

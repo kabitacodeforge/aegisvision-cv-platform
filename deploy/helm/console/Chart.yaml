@@ -1,0 +1,17 @@
+apiVersion: v2
+name: console
+description: AegisVision operator console — Next.js UI for every platform feature.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+home: https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+sources:
+  - https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+maintainers:
+  - name: Kabita Mandol
+    url: https://github.com/kabitacodeforge
+keywords:
+  - aegisvision
+  - console
+  - ui
+  - nextjs

@@ -1,0 +1,34 @@
+# CODEOWNERS — AegisVision
+#
+# Solo project authored + maintained by Kabita Mandol (@kabitacodeforge).
+# All paths default to the project owner. The proto/ + docs/adr/ +
+# security-sensitive paths are highlighted explicitly so the owner
+# review requirement is unambiguous.
+
+# Default: project owner reviews everything.
+*                                            @kabitacodeforge
+
+# Protobuf contracts — the most-CODEOWNERS-reviewed directory. ADR-0007.
+/proto/                                      @kabitacodeforge
+
+# Architecture Decision Records.
+/docs/adr/                                   @kabitacodeforge
+
+# Security-relevant code paths.
+/pkg/llm/                                    @kabitacodeforge
+/pkg/agent/                                  @kabitacodeforge
+/services/agent-service/                     @kabitacodeforge
+/services/policy-gate-service/               @kabitacodeforge
+/services/audit-service/                     @kabitacodeforge
+/services/auth-proxy/                        @kabitacodeforge
+/services/tenant-service/                    @kabitacodeforge
+
+# Supply chain.
+/.github/workflows/                          @kabitacodeforge
+/tools/airgap/                               @kabitacodeforge
+/deploy/platform/                            @kabitacodeforge
+/deploy/chaos/                               @kabitacodeforge
+
+# Compliance evidence packages.
+/docs/compliance/                            @kabitacodeforge
+/services/compliance-evidence-service/       @kabitacodeforge

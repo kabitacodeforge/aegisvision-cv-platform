@@ -1,0 +1,14 @@
+apiVersion: v2
+name: api-gateway
+description: Public REST entry point for AegisVision (T0 service).
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+home: https://github.com/kabitacodeforge/AegisVision-Computer-Vision-System
+maintainers:
+  - name: Kabita Mandol
+    url: https://github.com/kabitacodeforge
+keywords:
+  - aegisvision
+  - api-gateway
+  - control-plane
